@@ -57,7 +57,7 @@ Code that we create in class (as well as this syllabus) will be published on the
 For this class, there will be weekly homework, a midterm critique, and a final project that you will present to the class.  The grading breakdown is as follows:
 
 * Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
-* Everyone needs to complete four reviews and four short works, presented in class and published online on the day it is due (40%).
+* Everyone needs to complete four short works, presented in class and published online on the day they are due (40%).
 * Everyone needs to complete a midterm critique where they present a sketch of their final project (10%).
 * Everyone needs to create a final sound-based project.  This project a piece of software, a piece of hardware, a piece of music, an installation, or anything in between (25%).
 
@@ -69,23 +69,23 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (1/31):** Introduction to the class.  Introduction to sound.  Intro to Max/MSP.
+**Week 1 (1/31):** Introduction to the class.  Introduction to sound and contemporary audio technology. Crash course in psychoacoustics and musical informatics.
 
-**Week 2 (2/7):** Intro to the Serge Modular, and sound synthesis.
+**Week 2 (2/7):** Intro to Max/MSP, and sound synthesis.
 
 **Week 3 (2/14):** Sampling and working digital audio files.
 
 **Week 4 (2/21):** Working with multi-channel audio and polyphony.
 
-**Week 5 (2/28):** Field trip to Sound Circuits @ Lincoln Center.
+**Week 5 (2/28):** Sequencing and state control.
 
-**Week 6 (3/7):** MIDI, CV, and interfacing with the Serge from the computer.
+**Week 6 (3/7):** MIDI and hardware interfaces.
 
 **Week 7 (3/14):** Midterm critique.
 
-**Week 8 (3/28):** Building hardware controllers.
+**Week 8 (3/28):** Time domain signal processing.
 
-**Week 9 (4/4):** Time domain signal processing.
+**Week 9 (4/4):** Physical modeling.
 
 **Week 10 (4/11):** Frequency domain signal processing.
 
