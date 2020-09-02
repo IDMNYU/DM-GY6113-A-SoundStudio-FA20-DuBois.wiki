@@ -69,33 +69,33 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (1/31):** Introduction to the class.  Introduction to sound and contemporary audio technology. Crash course in psychoacoustics and musical informatics.
+**Week 1 (9/8):** Introduction to the class.  Introduction to sound and contemporary audio technology. Crash course in psychoacoustics and musical informatics.
 
-**Week 2 (2/7):** Intro to Max/MSP, and sound synthesis.
+**Week 2 (9/15):** Intro to Max/MSP, and sound synthesis.
 
-**Week 3 (2/14):** Sampling and working digital audio files.
+**Week 3 (9/22):** Sampling and working digital audio files.
 
-**Week 4 (2/21):** Working with multi-channel audio and polyphony.
+**Week 4 (9/29):** Working with multi-channel audio and polyphony.
 
-**Week 5 (2/28):** Sequencing and state control.
+**Week 5 (10/6):** Sequencing and state control.
 
-**Week 6 (3/7):** MIDI and hardware interfaces.
+**Week 6 (10/13):** MIDI and hardware interfaces.
 
-**Week 7 (3/14):** Midterm critique.
+**Week 7 (10/20):** Midterm critique.
 
-**Week 8 (3/28):** Time domain signal processing.
+**Week 8 (10/27):** Time domain signal processing.
 
-**Week 9 (4/4):** Physical modeling.
+**Week 9 (11/3):** Physical modeling.
 
-**Week 10 (4/11):** Frequency domain signal processing.
+**Week 10 (11/10):** Frequency domain signal processing.
 
-**Week 11 (4/18):** Code-based audio systems.
+**Week 11 (11/17):** Code-based audio systems.
 
-**Week 12 (4/25):** Algorithmic composition and probabilistic systems.
+**Week 12 (11/24):** Algorithmic composition and probabilistic systems.
 
-**Week 13 (5/2):** Audio analysis systems.
+**Week 13 (12/1):** Audio analysis systems.
 
-**Week 14 (5/9):** Debugging for the final.
+**Week 14 (12/8):** Debugging for the final.
 
 FINAL PRESENTATION TBA!!!
 
