@@ -97,7 +97,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 14 (12/8):** Debugging for the final.
 
-FINAL PRESENTATION TBA!!!
+**Week 15 (12/15): FINAL PRESENTATION [video](https://nyu.zoom.us/rec/share/9so04xlQzALNKqOUUdnfZoyFP0wOq2LstcyzMB-Q31qgjE6McOtb5b8zGjD6Isf8.8xTMna0ALkDs2bOI)
 
 Enjoy the class!
 
