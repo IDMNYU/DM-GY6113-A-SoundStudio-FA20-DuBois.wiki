@@ -81,7 +81,8 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 6 (10/13):** MIDI and hardware interfaces. [Recording](https://nyu.zoom.us/rec/share/L726k7OfUJGAE1momueEC6v1yoivwTiO-5ZrYAp5YeU6VT2q9GPIAg6-6DFc49kH.pUS-pishxkFTR86Z)
 
-**Week 7 (10/20):** Midterm critique. [Recording P1](https://nyu.zoom.us/rec/play/lvP6iEwQ412dhZIqMaJGeDmYLyqJ_Ould9qstY4nS9RiLOSYAknX2JpoXOS2Jr59jLtBb1_8btZwW-Fs.xwhXEfc5h9rjqetk?autoplay=true) [Recording P2](https://nyu.zoom.us/rec/play/dKyvNFLMjspkhXkyQZ66NPNF8SbBnTWpGPw1oePNnPFP0teCa58ibmCxXm1w8VrDro9wLL0gF22M1KNY.-I_Lfe2RFC4Vo_gc?autoplay=true)
+**Week 7 (10/20):** Midterm critique. [Recording P1](https://nyu.zoom.us/rec/play/lvP6iEwQ412dhZIqMaJGeDmYLyqJ_Ould9qstY4nS9RiLOSYAknX2JpoXOS2Jr59jLtBb1_8btZwW-Fs.xwhXEfc5h9rjqetk?autoplay=true) 
+ [Recording P2](https://nyu.zoom.us/rec/play/dKyvNFLMjspkhXkyQZ66NPNF8SbBnTWpGPw1oePNnPFP0teCa58ibmCxXm1w8VrDro9wLL0gF22M1KNY.-I_Lfe2RFC4Vo_gc?autoplay=true)
 
 **Week 8 (10/27):** Time domain signal processing. [Recording](https://nyu.zoom.us/rec/play/Cr3pn8a2KjRkKpdjhETgQ8L5e0Ay6Z2A993gIIVKSgDhxQWDReZ-Xf2-NQL76-qxvujGsTThjeRwqIOn.Bc80JJmqliaAzIi1?continueMode=true)
 
@@ -89,13 +90,13 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 10 (11/10):** Frequency domain signal processing. [Recording](https://nyu.zoom.us/rec/play/zsEVKHTTNFWN7J5rR9wyPtgBTzY0KEO465QpBpwuzxIRrH79PtonWgFnRnI0ppVukAfVsBDiD2NaBQaK.Wx5sT_urHeDVspKH?continueMode=true)
 
-**Week 11 (11/17):** Code-based audio systems.[Recording](https://nyu.zoom.us/rec/share/NVTZzIjt9no0gsx_beEVuSIsU7S7FjEj0DEgi_IjiYi2BetovmxdvsED_eSsUxBf.6fyjtbwLdZ7Nr4s0)
+**Week 11 (11/17):** Code-based audio systems. [Recording](https://nyu.zoom.us/rec/share/NVTZzIjt9no0gsx_beEVuSIsU7S7FjEj0DEgi_IjiYi2BetovmxdvsED_eSsUxBf.6fyjtbwLdZ7Nr4s0)
 
 **Week 12 (11/24):** Algorithmic composition and probabilistic systems. [Recording](https://nyu.zoom.us/rec/share/t3ep8m3tcQ0uGmUqhEEbr5OcHInl8KC2BOtxWreC5rvA5NI4BvN2EoifavYVKfMw.BodmGq6shW6pvWqQ)
 
-**Week 13 (12/1):** Audio analysis systems.[Recording](https://nyu.zoom.us/rec/share/cQ9CQdeMCUB67qqelAw2rlAFRPzmjnXge2JT6uL2EzBHTK6jQsQk9dWco5uBOK6k.cH99r5jA4U6j9FoH)
+**Week 13 (12/1):** Audio analysis systems. [Recording](https://nyu.zoom.us/rec/share/cQ9CQdeMCUB67qqelAw2rlAFRPzmjnXge2JT6uL2EzBHTK6jQsQk9dWco5uBOK6k.cH99r5jA4U6j9FoH)
 
-**Week 14 (12/8):** Debugging for the final.[Recording](https://nyu.zoom.us/rec/share/pff1G-6cVhqpUcul7_H1LlZLW-KxPDj_krMKCne7JY6HZZIgnAsPBXYOeAly0v_Z.ztqJvcr4c3ZN4FA2)
+**Week 14 (12/8):** Debugging for the final. [Recording](https://nyu.zoom.us/rec/share/pff1G-6cVhqpUcul7_H1LlZLW-KxPDj_krMKCne7JY6HZZIgnAsPBXYOeAly0v_Z.ztqJvcr4c3ZN4FA2)
 
 **Week 15 (12/15):** FINAL PRESENTATION [Recording](https://nyu.zoom.us/rec/share/9so04xlQzALNKqOUUdnfZoyFP0wOq2LstcyzMB-Q31qgjE6McOtb5b8zGjD6Isf8.8xTMna0ALkDs2bOI)
 
