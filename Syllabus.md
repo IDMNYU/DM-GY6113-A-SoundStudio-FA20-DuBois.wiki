@@ -91,13 +91,13 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 11 (11/17):** Code-based audio systems.
 
-**Week 12 (11/24):** Algorithmic composition and probabilistic systems.
+**Week 12 (11/24):** Algorithmic composition and probabilistic systems. [Recording](https://nyu.zoom.us/rec/share/t3ep8m3tcQ0uGmUqhEEbr5OcHInl8KC2BOtxWreC5rvA5NI4BvN2EoifavYVKfMw.BodmGq6shW6pvWqQ)
 
-**Week 13 (12/1):** Audio analysis systems.
+**Week 13 (12/1):** Audio analysis systems.[Recording](https://nyu.zoom.us/rec/share/cQ9CQdeMCUB67qqelAw2rlAFRPzmjnXge2JT6uL2EzBHTK6jQsQk9dWco5uBOK6k.cH99r5jA4U6j9FoH)
 
-**Week 14 (12/8):** Debugging for the final.
+**Week 14 (12/8):** Debugging for the final.[Recording](https://nyu.zoom.us/rec/share/pff1G-6cVhqpUcul7_H1LlZLW-KxPDj_krMKCne7JY6HZZIgnAsPBXYOeAly0v_Z.ztqJvcr4c3ZN4FA2)
 
-**Week 15 (12/15): FINAL PRESENTATION [video](https://nyu.zoom.us/rec/share/9so04xlQzALNKqOUUdnfZoyFP0wOq2LstcyzMB-Q31qgjE6McOtb5b8zGjD6Isf8.8xTMna0ALkDs2bOI)
+**Week 15 (12/15):** FINAL PRESENTATION [Recording](https://nyu.zoom.us/rec/share/9so04xlQzALNKqOUUdnfZoyFP0wOq2LstcyzMB-Q31qgjE6McOtb5b8zGjD6Isf8.8xTMna0ALkDs2bOI)
 
 Enjoy the class!
 
